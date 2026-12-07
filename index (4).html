@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AHMED STORE | أحمد ستور - وجهتك الأولى لشحن الألعاب وخدمات السوشيال ميديا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root {
+      --bg-dark: #070b14;
+      --bg-card: #0f172a;
+      --bg-card-hover: #16213e;
+      --primary: #8b5cf6;
+      --primary-glow: rgba(139, 92, 246, 0.45);
+      --secondary: #06b6d4;
+      --secondary-glow: rgba(6, 182, 212, 0.4);
+      --accent-gold: #f59e0b;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1ebe57;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: rgba(148, 163, 184, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(139, 92, 246, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(6, 182, 212, 0.1) 0%, transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(245, 158, 11, 0.06) 0%, transparent 45%);
+      min-height: 100vh;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #05080f;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, var(--primary), var(--secondary));
+      border-radius: 10px;
+    }
+
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header & Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(7, 11, 20, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: #fff;
+      box-shadow: 0 0 20px var(--primary-glow);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-size: 1.25rem;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      background: linear-gradient(90deg, #fff, #c4b5fd, #67e8f9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.1;
+    }
+
+    .logo-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: 0.25s;
+    }
+
+    .nav-links a:hover {
+      color: #fff;
+      text-shadow: 0 0 12px rgba(255, 255, 255, 0.4);
+    }
+
+    .nav-wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(37, 211, 102, 0.14);
+      color: var(--whatsapp);
+      border: 1px solid rgba(37, 211, 102, 0.35);
+      padding: 9px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    .nav-wa-btn:hover {
+      background: var(--whatsapp);
+      color: #041b0c;
+      box-shadow: 0 0 20px rgba(37, 211, 102, 0.4);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 64px 0 48px;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(139, 92, 246, 0.14);
+      border: 1px solid rgba(139, 92, 246, 0.35);
+      color: #ddd6fe;
+      padding: 7px 18px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      box-shadow: 0 0 25px rgba(139, 92, 246, 0.18);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.3rem);
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, #a78bfa, #38bdf8, #fbbf24);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      max-width: 720px;
+      margin: 0 auto 30px;
+      color: #cbd5e1;
+      font-size: 1.12rem;
+      line-height: 1.8;
+    }
+
+    .hero-desc strong {
+      color: #fff;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 42px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--primary), #6d28d9);
+      color: #fff;
+      padding: 14px 30px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 1rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 25px -5px var(--primary-glow);
+      transition: 0.3s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 30px -5px rgba(139, 92, 246, 0.65);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      border: 1px solid var(--border-color);
+      transition: 0.3s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Quick Deals Banner */
+    .deals-strip {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(30, 27, 75, 0.85));
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 50px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    }
+
+    .deals-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .deals-title i {
+      font-size: 1.5rem;
+      color: var(--accent-gold);
+      background: rgba(245, 158, 11, 0.15);
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .deals-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .deal-pill {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: 0.25s;
+      color: #fff;
+    }
+
+    .deal-pill:hover {
+      border-color: var(--accent-gold);
+      background: rgba(245, 158, 11, 0.1);
+    }
+
+    .deal-pill .badge-tag {
+      color: var(--accent-gold);
+      font-weight: 800;
+      font-size: 0.8rem;
+    }
+
+    /* Section Headings */
+    .section-head {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-head h2 {
+      font-size: 1.9rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Filter Tabs & Search */
+    .catalog-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tab-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border-color);
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: 0.25s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+      border-color: rgba(139, 92, 246, 0.4);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--primary), #6d28d9);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 6px 20px var(--primary-glow);
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 260px;
+      flex: 1;
+      max-width: 340px;
+    }
+
+    .search-box input {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: #fff;
+      padding: 11px 42px 11px 16px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      outline: none;
+      transition: 0.25s;
+    }
+
+    .search-box input:focus {
+      border-color: var(--secondary);
+      box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.15);
+    }
+
+    .search-box i {
+      position: absolute;
+      right: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 22px;
+      margin-bottom: 65px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      background: var(--bg-card-hover);
+      border-color: rgba(139, 92, 246, 0.5);
+      box-shadow: 0 18px 35px -10px rgba(0, 0, 0, 0.6), 0 0 20px rgba(139, 92, 246, 0.15);
+    }
+
+    .card-banner {
+      height: 135px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .card-banner i {
+      font-size: 3.3rem;
+      color: rgba(255, 255, 255, 0.92);
+      filter: drop-shadow(0 6px 15px rgba(0, 0, 0, 0.4));
+      z-index: 2;
+      transition: 0.3s;
+    }
+
+    .service-card:hover .card-banner i {
+      transform: scale(1.1);
+    }
+
+    .card-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(7, 11, 20, 0.78);
+      backdrop-filter: blur(6px);
+      color: #fff;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      z-index: 3;
+    }
+
+    .card-badge.hot {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      border: none;
+    }
+
+    .card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-cat {
+      font-size: 0.78rem;
+      color: var(--secondary);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-color);
+      gap: 10px;
+    }
+
+    .availability-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #34d399;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      padding: 6px 11px;
+      border-radius: 9px;
+    }
+
+    .card-btn {
+      background: linear-gradient(135deg, var(--secondary), #0284c7);
+      color: #fff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: 0.25s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-btn:hover {
+      box-shadow: 0 0 18px var(--secondary-glow);
+      transform: scale(1.03);
+    }
+
+    /* Why Us & How It Works */
+    .info-section {
+      margin-bottom: 65px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .feature-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 24px 20px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .feature-box:hover {
+      border-color: rgba(6, 182, 212, 0.45);
+      transform: translateY(-4px);
+    }
+
+    .feature-icon {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 14px;
+      border-radius: 15px;
+      background: rgba(139, 92, 246, 0.14);
+      color: #a78bfa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+    }
+
+    .feature-box h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .feature-box p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .step-card {
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.5));
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 24px 20px;
+      position: relative;
+      text-align: center;
+    }
+
+    .step-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      font-weight: 900;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px;
+      box-shadow: 0 0 15px var(--primary-glow);
+    }
+
+    .step-card h4 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .step-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Footer */
+    footer {
+      background: #04070d;
+      border-top: 1px solid var(--border-color);
+      padding: 45px 0 28px;
+      text-align: center;
+    }
+
+    .footer-brand {
+      font-size: 1.45rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #fff, #a78bfa, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .footer-slogan {
+      color: #e2e8f0;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .footer-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(37, 211, 102, 0.14);
+      color: var(--whatsapp);
+      border: 1px solid rgba(37, 211, 102, 0.35);
+      padding: 10px 22px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 800;
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+
+    .footer-wa:hover {
+      background: var(--whatsapp);
+      color: #03190b;
+    }
+
+    .copyright {
+      color: #64748b;
+      font-size: 0.85rem;
+    }
+
+    /* Floating WhatsApp */
+    .floating-wa {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--whatsapp);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+      z-index: 999;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .floating-wa:hover {
+      transform: scale(1.1);
+      background: var(--whatsapp-dark);
+    }
+
+    /* Order Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #0f172a;
+      border: 1px solid rgba(139, 92, 246, 0.4);
+      border-radius: 22px;
+      width: 100%;
+      max-width: 530px;
+      padding: 26px;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.75);
+      animation: modalPop 0.25s ease-out;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    @keyframes modalPop {
+      from { transform: scale(0.93); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #fff;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+
+    .modal-close:hover {
+      background: rgba(239, 68, 68, 0.25);
+      color: #fca5a5;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .modal-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: #fff;
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      font-weight: 900;
+    }
+
+    .modal-header p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #e2e8f0;
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .pkg-item {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 12px;
+      cursor: pointer;
+      transition: 0.2s;
+      text-align: center;
+    }
+
+    .pkg-item:hover {
+      border-color: rgba(139, 92, 246, 0.5);
+    }
+
+    .pkg-item.selected {
+      background: rgba(139, 92, 246, 0.18);
+      border-color: var(--primary);
+      box-shadow: 0 0 15px rgba(139, 92, 246, 0.25);
+    }
+
+    .pkg-name {
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .pkg-status {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+    }
+
+    .input-field {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-color);
+      color: #fff;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    .input-field:focus {
+      border-color: var(--secondary);
+    }
+
+    .id-hint {
+      font-size: 0.8rem;
+      color: #94a3b8;
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .inquiry-note {
+      background: rgba(6, 182, 212, 0.1);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      border-radius: 14px;
+      padding: 13px 15px;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+      color: #cffafe;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.55;
+    }
+
+    .inquiry-note i {
+      color: var(--secondary);
+      font-size: 1.15rem;
+      margin-top: 3px;
+    }
+
+    .submit-wa-btn {
+      width: 100%;
+      background: linear-gradient(135deg, var(--whatsapp), #16a34a);
+      color: #fff;
+      border: none;
+      padding: 14px;
+      border-radius: 14px;
+      font-size: 1.05rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+      transition: 0.25s;
+    }
+
+    .submit-wa-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(37, 211, 102, 0.5);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .packages-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 42px 0 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="logo">
+        <div class="logo-icon"><i class="fas fa-gamepad"></i></div>
+        <div class="logo-text">
+          <span class="logo-title">AHMED STORE</span>
+          <span class="logo-sub">أحمد ستور لشحن الألعاب</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#why-us">ليه تختارنا؟</a></li>
+        <li><a href="#how-to-order">طريقة الطلب</a></li>
+      </ul>
+
+      <a href="https://wa.me/201271308042" target="_blank" class="nav-wa-btn">
+        <i class="fab fa-whatsapp"></i>
+        <span>01271308042</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">
+        <span>🔥 مرحباً بك في AHMED STORE 🔥</span>
+      </div>
+
+      <h1>وجهتك الأولى لشحن الألعاب و<span>خدمات السوشيال ميديا!</span></h1>
+
+      <p class="hero-desc">
+        مع <strong>أحمد ستور</strong>، شحنك أسهل وأسرع، وخدماتك مضمونة بإذن الله ❤️<br>
+        شحن جواهر فري فاير 💎، شحن الألعاب المختلفة، التطبيقات والخدمات الرقمية، وزيادة متابعين ولايكات ومشاهدات السوشيال ميديا مع عروض وخصومات مميزة باستمرار.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary">
+          <i class="fas fa-bolt"></i>
+          <span>تصفح الألعاب والخدمات</span>
+        </a>
+        <a href="https://wa.me/201271308042?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20AHMED%20STORE%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B6" target="_blank" class="btn-secondary">
+          <i class="fab fa-whatsapp" style="color: var(--whatsapp);"></i>
+          <span>تواصل واتساب: 01271308042</span>
+        </a>
+      </div>
+
+      <!-- Featured Deals Strip -->
+      <div class="deals-strip">
+        <div class="deals-title">
+          <i class="fas fa-fire-alt"></i>
+          <div style="text-align: right;">
+            <div style="font-weight: 900; font-size: 1.05rem;">عروض وخصومات مميزة باستمرار 🔥</div>
+            <div style="font-size: 0.85rem; color: var(--text-muted);">اختر العرض المناسب واضغط للاستفسار عن السعر والطلب</div>
+          </div>
+        </div>
+        <div class="deals-pills">
+          <div class="deal-pill" onclick="openOrderModal('freefire', 0)">
+            <span>💎 100 جوهرة فري فاير</span>
+            <span class="badge-tag">اسأل عن السعر</span>
+          </div>
+          <div class="deal-pill" onclick="openOrderModal('pubg', 0)">
+            <span>🪂 60 شدة ببجي UC</span>
+            <span class="badge-tag">اسأل عن السعر</span>
+          </div>
+          <div class="deal-pill" onclick="openOrderModal('social', 0)">
+            <span>🚀 1000 متابع سوشيال</span>
+            <span class="badge-tag">عرض مميز</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section id="services" class="container">
+    <div class="section-head">
+      <h2>🎮 خدماتنا في AHMED STORE</h2>
+      <p>اختر اللعبة أو الخدمة وحدد الباقة المناسبة لطلبها مباشرة عبر واتساب</p>
+    </div>
+
+    <div class="catalog-controls">
+      <div class="tabs">
+        <button class="tab-btn active" data-filter="all"><i class="fas fa-th-large"></i> الكل</button>
+        <button class="tab-btn" data-filter="games"><i class="fas fa-gamepad"></i> شحن الألعاب</button>
+        <button class="tab-btn" data-filter="social"><i class="fas fa-share-alt"></i> خدمات السوشيال</button>
+        <button class="tab-btn" data-filter="apps"><i class="fas fa-gem"></i> التطبيقات والخدمات الرقمية</button>
+      </div>
+
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchInput" placeholder="ابحث عن لعبة أو خدمة..." />
+      </div>
+    </div>
+
+    <div class="cards-grid" id="cardsGrid"></div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us" class="container info-section">
+    <div class="section-head">
+      <h2>⭐ ليه تختار AHMED STORE؟</h2>
+      <p>نلتزم بأعلى معايير الجودة والسرعة لخدمة كل عملائنا</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-box">
+        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+        <h3>سرعة في تنفيذ الطلبات</h3>
+        <p>شحن فوري وسريع لحسابك بمجرد تأكيد بيانات الطلب.</p>
+      </div>
+      <div class="feature-box">
+        <div class="feature-icon"><i class="fas fa-tags"></i></div>
+        <h3>أسعار مناسبة للجميع</h3>
+        <p>عروض وخصومات مستمرة تناسب جميع اللاعبين وصناع المحتوى.</p>
+      </div>
+      <div class="feature-box">
+        <div class="feature-icon"><i class="fas fa-heart"></i></div>
+        <h3>اهتمام بكل عميل</h3>
+        <p>تواصل راقي ومتابعة دقيقة لكل طلب حتى تمام التنفيذ بنجاح.</p>
+      </div>
+      <div class="feature-box">
+        <div class="feature-icon"><i class="fab fa-whatsapp"></i></div>
+        <h3>دعم ومتابعة عبر واتساب</h3>
+        <p>خدمة عملاء متواجدة للرد على استفساراتك وتأكيد طلباتك.</p>
+      </div>
+      <div class="feature-box">
+        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>الثقة والأمان في التعامل</h3>
+        <p>طرق شحن رسمية وآمنة 100% بالـ ID بدون الحاجة لبيانات سرية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Order -->
+  <section id="how-to-order" class="container info-section">
+    <div class="section-head">
+      <h2>📲 طريقة الطلب</h2>
+      <p>أربع خطوات بسيطة تفصلك عن شحن حسابك</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h4>اختار اللعبة أو الخدمة المطلوبة</h4>
+        <p>تصفح قائمة الألعاب، الاشتراكات الرقمية، أو خدمات السوشيال ميديا.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h4>حدد الباقة المناسبة</h4>
+        <p>اختر كمية الجواهر أو الشدات أو باقة المتابعين التي تناسبك.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h4>اضغط على زر الطلب عبر واتساب</h4>
+        <p>أدخل الـ ID أو رابط الحساب واضغط لفتح محادثة الواتساب تلقائياً.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <h4>ابعت بيانات طلبك وانتظر التأكيد</h4>
+        <p>أرسل الرسالة الجاهزة على واتساب وسيتم الرد عليك فوراً بالسعر والتأكيد.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-brand">AHMED STORE</div>
+      <div class="footer-slogan">ثقتكم شرف لينا ❤️ اشحن واستمتع وسيب الباقي علينا!</div>
+      <a href="https://wa.me/201271308042" target="_blank" class="footer-wa">
+        <i class="fab fa-whatsapp"></i>
+        <span>للطلب والاستفسار واتساب: 01271308042</span>
+      </a>
+      <div class="copyright">© 2026 AHMED STORE | أحمد ستور - جميع الحقوق محفوظة</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/201271308042" target="_blank" class="floating-wa" title="تواصل معنا عبر واتساب">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Order Modal -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeOrderModal()"><i class="fas fa-times"></i></button>
+
+      <div class="modal-header">
+        <div class="modal-icon" id="modalIcon"><i class="fas fa-gem"></i></div>
+        <div>
+          <h3 id="modalTitle">شحن جواهر فري فاير</h3>
+          <p id="modalSubtitle">حدد الباقة المناسبة وأدخل بيانات حسابك</p>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div class="form-label">
+          <span>1. اختر الباقة المناسبة:</span>
+        </div>
+        <div class="packages-grid" id="modalPackages"></div>
+      </div>
+
+      <div class="form-group">
+        <div class="form-label">
+          <span id="inputLabel">2. أدخل ID اللاعب:</span>
+        </div>
+        <input type="text" id="playerInput" class="input-field" placeholder="اكتب الـ ID أو الرابط هنا..." />
+        <div class="id-hint" id="idHint">
+          <i class="fas fa-info-circle"></i>
+          <span>تأكد من كتابة البيانات بشكل صحيح لضمان سرعة التنفيذ.</span>
+        </div>
+      </div>
+
+      <div class="inquiry-note">
+        <i class="fas fa-comments-dollar"></i>
+        <div>
+          بالضغط على الزر بالأسفل، سيتم توجيهك إلى محادثة واتساب الرسمية لـ <strong>AHMED STORE (01271308042)</strong> برسالة جاهزة لمعرفة السعر وتأكيد الطلب فوراً.
+        </div>
+      </div>
+
+      <button class="submit-wa-btn" onclick="sendOrderToWhatsApp()">
+        <i class="fab fa-whatsapp" style="font-size: 1.3rem;"></i>
+        <span>اطلب واستفسر عن السعر عبر واتساب</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const STORE_WHATSAPP_NUMBER = "201271308042";
+
+    const servicesData = [
+      {
+        id: "freefire",
+        category: "games",
+        categoryLabel: "شحن الألعاب",
+        title: "شحن جواهر فري فاير 💎",
+        desc: "شحن جواهر Free Fire بالـ ID فوري وآمن 100% مع توفر العضويات الأسبوعية والشهرية.",
+        badge: "الأكثر طلباً 🔥",
+        isHot: true,
+        icon: "fas fa-gem",
+        gradient: "linear-gradient(135deg, #f59e0b, #b45309)",
+        inputLabel: "أدخل ID اللاعب (Free Fire ID):",
+        placeholder: "مثال: 1234567890",
+        hint: "افتح اللعبة واضغط على صورتك الشخصية أعلى اليسار لنسخ الـ ID.",
+        packages: [
+          "100 جوهرة 💎",
+          "210 جوهرة 💎",
+          "530 جوهرة 💎",
+          "1080 جوهرة 💎",
+          "2200 جوهرة 💎",
+          "عضوية أسبوعية / شهرية"
+        ]
+      },
+      {
+        id: "pubg",
+        category: "games",
+        categoryLabel: "شحن الألعاب",
+        title: "شحن شدات ببجي موبايل",
+        desc: "شحن شدات PUBG Mobile بالـ ID بسرعة فائقة لتفعيل الرويال باس وفتح البكجات.",
+        badge: "شحن فوري",
+        isHot: false,
+        icon: "fas fa-crosshairs",
+        gradient: "linear-gradient(135deg, #eab308, #713f12)",
+        inputLabel: "أدخل ID اللاعب (PUBG ID):",
+        placeholder: "مثال: 5123456789",
+        hint: "اضغط على صورتك الشخصية في اللوبي وستجد الـ ID أعلى الشاشة.",
+        packages: [
+          "60 شدة UC",
+          "325 شدة UC",
+          "660 شدة UC",
+          "1800 شدة UC",
+          "3850 شدة UC",
+          "8100 شدة UC"
+        ]
+      },
+      {
+        id: "other-games",
+        category: "games",
+        categoryLabel: "شحن الألعاب",
+        title: "شحن الألعاب المختلفة",
+        desc: "شحن روبلوكس، فالورانت، فيفا موبايل (FC Mobile)، كول أوف ديوتي وجميع الألعاب.",
+        badge: "متاح الآن",
+        isHot: false,
+        icon: "fas fa-gamepad",
+        gradient: "linear-gradient(135deg, #8b5cf6, #4c1d95)",
+        inputLabel: "اكتب اسم اللعبة وبيانات الحساب / ID:",
+        placeholder: "مثال: روبلوكس - اسم المستخدم",
+        hint: "اكتب اسم اللعبة المطلوبة مع الـ ID أو اسم الحساب وسنرد عليك فوراً.",
+        packages: [
+          "شحن روبلوكس (Robux)",
+          "نقاط فالورانت (VP)",
+          "فيفا موبايل (FC Points)",
+          "كول أوف ديوتي (CP)",
+          "باقة مخصصة للعبة أخرى"
+        ]
+      },
+      {
+        id: "social",
+        category: "social",
+        categoryLabel: "خدمات السوشيال ميديا",
+        title: "زيادة متابعين وتفاعل السوشيال",
+        desc: "زيادة متابعين، لايكات، ومشاهدات حقيقية وسريعة لتيك توك، إنستجرام، فيسبوك، ويوتيوب.",
+        badge: "عروض مميزة 🚀",
+        isHot: true,
+        icon: "fas fa-users",
+        gradient: "linear-gradient(135deg, #ec4899, #831843)",
+        inputLabel: "أدخل رابط الحساب أو الفيديو:",
+        placeholder: "ضع الرابط هنا (تيك توك / إنستجرام / فيسبوك...)",
+        hint: "تأكد أن الحساب عام (Public) وليس خاصاً قبل إرسال الرابط.",
+        packages: [
+          "1000 متابع تيك توك / إنستجرام",
+          "5000 متابع تيك توك / إنستجرام",
+          "1000 لايك (إعجاب)",
+          "10,000 مشاهدة فيديو",
+          "متابعين ولايكات فيسبوك",
+          "باقة سوشيال مخصصة"
+        ]
+      },
+      {
+        id: "apps",
+        category: "apps",
+        categoryLabel: "التطبيقات والخدمات الرقمية",
+        title: "شحن التطبيقات والاشتراكات الرقمية",
+        desc: "تفعيل اشتراكات التطبيقات والمنصات الرقمية (جيميناي برو، سبوتيفاي، نتفليكس، تطبيقات الدردشة وغيرها).",
+        badge: "مضمون 100%",
+        isHot: false,
+        icon: "fas fa-crown",
+        gradient: "linear-gradient(135deg, #06b6d4, #164e63)",
+        inputLabel: "أدخل الإيميل أو رقم الحساب / ID التطبيق:",
+        placeholder: "اكتب الإيميل أو ID التطبيق المطلوب شحنه",
+        hint: "سيتم التواصل معك على واتساب لتأكيد تفاصيل التفعيل أو الشحن.",
+        packages: [
+          "اشتراك جيميناي برو (Gemini Pro)",
+          "اشتراك سبوتيفاي (Spotify)",
+          "اشتراك شاهد / نتفليكس",
+          "شحن تطبيقات البث والدردشة",
+          "تطبيق أو خدمة رقمية أخرى"
+        ]
+      }
+    ];
+
+    let currentFilter = "all";
+    let currentSearch = "";
+    let activeService = null;
+    let selectedPackageIndex = 0;
+
+    function renderCards() {
+      const grid = document.getElementById("cardsGrid");
+      grid.innerHTML = "";
+
+      const filtered = servicesData.filter(item => {
+        const matchesCat = currentFilter === "all" || item.category === currentFilter;
+        const matchesSearch =
+          item.title.toLowerCase().includes(currentSearch.toLowerCase()) ||
+          item.desc.toLowerCase().includes(currentSearch.toLowerCase()) ||
+          item.packages.some(p => p.toLowerCase().includes(currentSearch.toLowerCase()));
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div style="grid-column: 1/-1; text-align: center; padding: 40px; color: var(--text-muted);">
+            <i class="fas fa-search" style="font-size: 2rem; margin-bottom: 10px;"></i>
+            <p>لم يتم العثور على نتائج مطابقة لبحثك. تواصل معنا عبر واتساب وسنوفر لك طلبك فوراً!</p>
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "service-card";
+        card.innerHTML = `
+          <div class="card-banner" style="background: ${item.gradient};">
+            <span class="card-badge ${item.isHot ? 'hot' : ''}">${item.badge}</span>
+            <i class="${item.icon}"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">${item.categoryLabel}</div>
+            <h3 class="card-title">${item.title}</h3>
+            <p class="card-desc">${item.desc}</p>
+            <div class="card-footer">
+              <span class="availability-tag"><i class="fas fa-check-circle"></i> متاح الآن</span>
+              <button class="card-btn" onclick="openOrderModal('${item.id}', 0)">
+                <span>اختر الباقة</span>
+                <i class="fas fa-arrow-left"></i>
+              </button>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    // Tabs event
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        renderCards();
+      });
+    });
+
+    // Search event
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      currentSearch = e.target.value;
+      renderCards();
+    });
+
+    // Modal Logic
+    function openOrderModal(serviceId, pkgIndex = 0) {
+      activeService = servicesData.find(s => s.id === serviceId);
+      if (!activeService) return;
+
+      selectedPackageIndex = pkgIndex;
+
+      document.getElementById("modalTitle").textContent = activeService.title;
+      document.getElementById("modalSubtitle").textContent = activeService.categoryLabel;
+      const modalIcon = document.getElementById("modalIcon");
+      modalIcon.style.background = activeService.gradient;
+      modalIcon.innerHTML = `<i class="${activeService.icon}"></i>`;
+
+      document.getElementById("inputLabel").textContent = "2. " + activeService.inputLabel;
+      const playerInput = document.getElementById("playerInput");
+      playerInput.placeholder = activeService.placeholder;
+      playerInput.value = "";
+      document.getElementById("idHint").innerHTML = `<i class="fas fa-info-circle"></i> <span>${activeService.hint}</span>`;
+
+      renderModalPackages();
+      document.getElementById("orderModal").classList.add("open");
+    }
+
+    function renderModalPackages() {
+      const container = document.getElementById("modalPackages");
+      container.innerHTML = "";
+      activeService.packages.forEach((pkg, idx) => {
+        const div = document.createElement("div");
+        div.className = `pkg-item ${idx === selectedPackageIndex ? "selected" : ""}`;
+        div.onclick = () => {
+          selectedPackageIndex = idx;
+          renderModalPackages();
+        };
+        div.innerHTML = `
+          <div class="pkg-name">${pkg}</div>
+          <div class="pkg-status">استفسر عن السعر عبر واتساب</div>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function closeOrderModal() {
+      document.getElementById("orderModal").classList.remove("open");
+    }
+
+    document.getElementById("orderModal").addEventListener("click", (e) => {
+      if (e.target.id === "orderModal") closeOrderModal();
+    });
+
+    function sendOrderToWhatsApp() {
+      if (!activeService) return;
+      const selectedPkg = activeService.packages[selectedPackageIndex];
+      const accountData = document.getElementById("playerInput").value.trim() || "سيتم إرساله في المحادثة";
+
+      const message =
+        `🔥 *طلب جديد من موقع AHMED STORE* 🔥%0A%0A` +
+        `🎮 *الخدمة:* ${encodeURIComponent(activeService.title)}%0A` +
+        `📦 *الباقة المطلوبة:* ${encodeURIComponent(selectedPkg)}%0A` +
+        `🆔 *بيانات الحساب / ID:* ${encodeURIComponent(accountData)}%0A%0A` +
+        `ممكن أعرف السعر وتفاصيل التأكيد؟ ❤️`;
+
+      const waUrl = `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${message}`;
+      window.open(waUrl, "_blank");
+    }
+
+    // Initial render
+    renderCards();
+  </script>
+</body>
+</html>
